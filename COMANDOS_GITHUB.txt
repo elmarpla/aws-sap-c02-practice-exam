@@ -1,0 +1,97 @@
+═══════════════════════════════════════════════════════════════
+  COMANDOS PARA SUBIR A GITHUB - COPIA Y PEGA
+═══════════════════════════════════════════════════════════════
+
+PASO 1: Crear el repositorio en GitHub
+---------------------------------------
+1. Ve a: https://github.com/new
+2. Nombre: aws-sap-c02-practice-exam
+3. Descripción: Aplicación web interactiva para practicar el examen AWS SAP-C02
+4. Visibilidad: Public
+5. NO marques "Initialize with README"
+6. Click en "Create repository"
+
+
+PASO 2: Configurar Git (solo primera vez)
+------------------------------------------
+git config --global user.name "Tu Nombre"
+git config --global user.email "tu-email@ejemplo.com"
+
+
+PASO 3: Conectar con GitHub
+----------------------------
+# Reemplaza 'TU-USUARIO' con tu nombre de usuario de GitHub
+
+git remote add origin https://github.com/TU-USUARIO/aws-sap-c02-practice-exam.git
+
+
+PASO 4: Subir el código
+------------------------
+git branch -M main
+git push -u origin main
+
+
+PASO 5: Verificar
+------------------
+Ve a: https://github.com/TU-USUARIO/aws-sap-c02-practice-exam
+
+
+═══════════════════════════════════════════════════════════════
+  COMANDOS ADICIONALES ÚTILES
+═══════════════════════════════════════════════════════════════
+
+Ver el estado actual:
+---------------------
+git status
+
+
+Ver el historial de commits:
+-----------------------------
+git log --oneline
+
+
+Ver el remoto configurado:
+---------------------------
+git remote -v
+
+
+Si necesitas cambiar el remoto:
+--------------------------------
+git remote remove origin
+git remote add origin https://github.com/TU-USUARIO/nuevo-nombre.git
+
+
+═══════════════════════════════════════════════════════════════
+  ACTIVAR GITHUB PAGES (OPCIONAL)
+═══════════════════════════════════════════════════════════════
+
+1. Ve a tu repositorio en GitHub
+2. Click en "Settings"
+3. En el menú lateral, click en "Pages"
+4. En "Source", selecciona "main" branch
+5. Click en "Save"
+6. Espera unos minutos
+
+Tu app estará disponible en:
+https://TU-USUARIO.github.io/aws-sap-c02-practice-exam/
+
+
+═══════════════════════════════════════════════════════════════
+  RESUMEN DE LO QUE TIENES
+═══════════════════════════════════════════════════════════════
+
+✅ 490 preguntas de práctica AWS SAP-C02
+✅ Modo Examen interactivo
+✅ Modo Estudio con búsqueda en tiempo real
+✅ Búsqueda en preguntas y respuestas
+✅ Estadísticas y filtros
+✅ Diseño responsivo
+✅ Documentación completa
+✅ 3 commits realizados
+✅ 15 archivos listos
+✅ .gitignore configurado
+✅ README profesional
+
+═══════════════════════════════════════════════════════════════
+
+¡Todo listo para GitHub! 🚀
