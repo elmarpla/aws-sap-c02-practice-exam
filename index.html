@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen Práctica - AWS SAP-C02</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧪 Examen de Práctica - AWS SAP-C02</h1>
+            <div class="mode-selector">
+                <button id="btnExamMode" class="mode-btn active">Modo Examen</button>
+                <button id="btnStudyMode" class="mode-btn">Modo Estudio</button>
+            </div>
+            <div class="progress-info" id="progressInfo">
+                <span id="progressText">Pregunta 1 de 490</span>
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- Exam Mode -->
+            <div id="examMode" class="mode-content">
+                <div class="question-container">
+                    <div class="question-number">
+                        <h2 id="questionNumber">Pregunta 1</h2>
+                    </div>
+
+                    <div class="question-text">
+                        <p id="questionText">Cargando pregunta...</p>
+                    </div>
+
+                    <div class="options-container">
+                        <div id="optionsWrapper"></div>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button id="btnPrevious" class="btn btn-secondary">← Anterior</button>
+                        <button id="btnReveal" class="btn btn-info">Mostrar Respuesta</button>
+                        <button id="btnNext" class="btn btn-primary">Siguiente →</button>
+                    </div>
+                </div>
+
+                <aside class="sidebar">
+                    <div class="stats-box">
+                        <h3>Estadísticas</h3>
+                        <div class="stat-item">
+                            <span>Respondidas:</span>
+                            <strong id="statAnswered">0</strong>
+                        </div>
+                        <div class="stat-item">
+                            <span>Correctas:</span>
+                            <strong id="statCorrect">0</strong>
+                        </div>
+                        <div class="stat-item">
+                            <span>Incorrectas:</span>
+                            <strong id="statIncorrect">0</strong>
+                        </div>
+                    </div>
+
+                    <div class="navigation-box">
+                        <h3>Ir a Pregunta</h3>
+                        <input type="number" id="jumpInput" min="1" max="490" placeholder="Número">
+                        <button id="btnJump" class="btn btn-small">Ir</button>
+                    </div>
+
+                    <div class="filter-box">
+                        <h3>Filtros</h3>
+                        <button id="btnShowAll" class="btn btn-small active">Todas</button>
+                        <button id="btnShowAnswered" class="btn btn-small">Respondidas</button>
+                        <button id="btnShowPending" class="btn btn-small">Pendientes</button>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Study Mode -->
+            <div id="studyMode" class="mode-content hidden">
+                <div class="study-container">
+                    <div class="search-box">
+                        <h3>🔍 Buscar Preguntas</h3>
+                        <input type="text" id="searchInput" placeholder="Buscar en preguntas o respuestas...">
+                        <div class="search-stats">
+                            <span id="searchResults">490 preguntas encontradas</span>
+                        </div>
+                    </div>
+
+                    <div class="questions-list" id="questionsList">
+                        <!-- Questions will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div id="answerModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Respuesta Correcta</h3>
+                <button id="closeModal" class="close-btn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="answer-info">
+                    <p><strong>Respuesta Correcta:</strong> <span id="answerLetter" class="answer-badge"></span></p>
+                    <p id="answerText"></p>
+                    <div id="userAnswer" class="user-answer-info hidden">
+                        <p><strong>Tu Respuesta:</strong> <span id="userAnswerLetter"></span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="btnCloseModal" class="btn btn-primary">Entendido</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
